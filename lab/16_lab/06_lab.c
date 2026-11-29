@@ -2,12 +2,11 @@
 
 int main()
 {
-    int m, n,mu,a,b,sum=0;
+    int m, n, mu, a, b, sum = 0;
     printf("enter m and n ");
     scanf("%d", &m);
 
-
-    int array[m][m],array_2[m][m];
+    int array[m][m], array_2[m][m];
 
     for (int i = 0; i < m; i++)
     {
@@ -27,16 +26,16 @@ int main()
         }
     }
     int mul[m][m];
-    for (int i = 0; i < m ; i++)
+    for (int i = 0; i < m; i++)
     {
-       for (int j = 0; j < m; j++)
-       {
-            mul[m][m]=0;
+        for (int j = 0; j < m; j++)
+        {
+            mul[i][j] = 0;
             for (int k = 0; k < m; k++)
             {
-                mul[m][m]=mul[m][m]+array[i][k]+array_2[k][j];
+                mul[i][j] = mul[i][j] + (array[i][k]*array_2[k][j]);
             }
-       }
+        }
     }
     for (int i = 0; i < m; i++)
     {
